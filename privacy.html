@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | Signal QR Generator</title>
+<meta name="description" content="Signal's privacy policy: how the free browser-based QR code generator handles your data (it doesn't — everything runs locally).">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://signal-qr.example.com/privacy.html">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header" role="banner">
+  <div class="wrap header-row">
+    <a href="index.html" class="brand" aria-label="Signal — home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      Signal
+    </a>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="wrap" style="max-width:760px; padding:60px 24px;">
+      <h1>Privacy Policy</h1>
+      <p class="section-lede">Last updated 2026. Signal is a static, frontend-only website — this policy is short because there isn't much to say.</p>
+
+      <h2>What we collect</h2>
+      <p>Nothing. The content you type into the QR generator (URLs, WiFi passwords, contact details, etc.) is processed entirely in your browser using JavaScript. It is never transmitted to a server, because this site has no server-side component or backend of any kind.</p>
+
+      <h2>Local storage</h2>
+      <p>Your QR history, favorites, and theme preference are saved using your browser's local storage, a feature built into every modern browser. This data stays on your device and is never uploaded anywhere. Clearing your browser data or using the "Clear all" button removes it.</p>
+
+      <h2>Cookies</h2>
+      <p>This site does not set tracking or advertising cookies.</p>
+
+      <h2>Third-party fonts</h2>
+      <p>Google Fonts are loaded from Google's servers to display this page's typography. Loading a font may expose your IP address to Google in the same way any external resource request does.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy can be sent to <a href="mailto:hello@signal-qr.example.com">hello@signal-qr.example.com</a>.</p>
+
+      <p><a href="index.html">← Back to the generator</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-bottom">
+    <p>© <span id="footer-year"></span> Signal QR Generator.</p>
+  </div>
+</footer>
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
